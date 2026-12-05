@@ -6,6 +6,7 @@
   <title>Home</title>
   <link rel="stylesheet" href="reset.css">
   <link rel="stylesheet" href="home.css">
+  <script? src="lightbox.js" defer></script>
 </head>
 <body>
   <div class="wrapper">
@@ -29,19 +30,19 @@
      
   <section class="intro"><p> There are 25 things to do, split into 5 categories, which you can find below or under "Activities." There is also a map with all of the activity locations. </p></section>
 
-<section class="photo"><img src="images/homecafe.jpg" alt="Title"></section>
+<section class="photo"><img src="images/homecafe.jpg" alt="Title" class="thumbnail"></section>
 
-<section class="photo"><img src="images/homepark.jpg" alt="Title"></section>
+<section class="photo"><img src="images/homepark.jpg" alt="Title" class="thumbnail"></section>
 
-<section class="photo"><img src="images/homemuseum.jpg" alt="Title"></section>
+<section class="photo"><img src="images/homemuseum.jpg" alt="Title" class="thumbnail"></section>
 
 <section class="links">
 <ul>
-  <li><a href="play.html">Play</a></li>
-  <li><a href="relax.html">Relax</a></li>
-  <li><a href="outside.html">Outside</a></li>
-  <li><a href="shop.html">Shop</a></li>
-  <li><a href="viewx.html">View</a></li>
+  <li class="hoverl"><a href="play.html">Play</a></li>
+  <li class="hoverl"><a href="relax.html">Relax</a></li>
+  <li class="hoverl"><a href="outside.html">Outside</a></li>
+  <li class="hoverl"><a href="shop.html">Shop</a></li>
+  <li class="hoverl"><a href="viewx.html">View</a></li>
 </ul>
 </section>
 
@@ -53,6 +54,16 @@
 <small> Olivia Humphrey's <br> Cincinnati Activity Guide 
 </small>
 </footer>
+
+<section id="lightbox" class="lightbox">
+
+  <div class="lightbox-content">
+
+    <button id="close-btn" class="close-btn">&times;</button>
+
+    <img id="lightbox-img" src="" alt="">
+  </div>
+</section>
 
 </body>
 </div>

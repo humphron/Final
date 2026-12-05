@@ -26,6 +26,30 @@ main section {
   grid-column: span 1;
   line-height: 1.5rem;
   padding-left: 1rem;
+  align-content: center;
+}
+
+.links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  list-style-type: none;
+}
+
+.hoverl a {
+  color: rgb(45, 84, 7);
+  text-decoration: none;
+  padding: .5rem 2rem;
+  background-color: #799c06;
+  border-radius: .5rem;
+}
+
+.hoverl a:hover {
+  background-color: rgb(45, 84, 7);
+  color: bisque;
+  border-radius: 1rem;
+  font-style: oblique;
 }
 
 .map {
