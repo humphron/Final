@@ -6,6 +6,8 @@
   <title>Activities | Cincinnati Activity Guide</title>
   <link rel="stylesheet" href="reset.css">
   <link rel="stylesheet" href="list.css">
+  <link rel="stylesheet" href="lightbox.css">
+  <script src="lightbox.js" defer></script>
 </head>
 <body>
   
@@ -38,15 +40,28 @@ href="play.html">Play</a>
 </section>
 
 <section class="img-row">
-<img src="images/boat.jpg" alt="River Boat on Ohio River">
-<img src="images/boatnight.jpg" alt="River Boat at Night">
+<img class="thumbnail" src="images/boat.jpg" alt="River Boat on Ohio River">
+<img class="thumbnail" src="images/boatnight.jpg" alt="River Boat at Night">
 </section>
 
 
-</body>
-</div>
+
+
 <footer>
 <small> Olivia Humphrey's <br> Cincinnati Activity Guide 
 </small>
 </footer>
+
+<section id="lightbox" class="lightbox">
+
+  <div class="lightbox-content">
+
+    <button id="close-btn" class="close-btn">&times;</button>
+
+    <img id="lightbox-img" src="" alt="">
+  </div>
+</section>
+
+</div>
+</body>
 </html>

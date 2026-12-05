@@ -6,6 +6,8 @@
   <title>Relax | Cincinnati Activity Guide</title>
   <link rel="stylesheet" href="reset.css">
   <link rel="stylesheet" href="cats.css">
+  <link rel="stylesheet" href="lightbox.css">
+  <script src="lightbox.js" defer></script>
 </head>
 <body>
    <div class="wrapper">
@@ -25,36 +27,36 @@
 <main>
 <h2>Relax</h2>
 
-<figure>
-<img src="images/ricle/22.jpg" alt="Sensory deprivation tank">
+<figure class="img-row">
+<img src="images/ricle/22.jpg" alt="Sensory deprivation tank" class="thumbnail">
 
 </figure>
 <h3>Quiet the mind @ Enhancing Your World Holistic Recovery and Wellness Center</h3>
 <p>Float in a sensory deprivation tank and find that all your thoughts suddenly become crystal clear.</p>
 
-<figure>
-<img src="images/ricle/27.jpg" alt="Making custom candle scents"></figure>
+<figure class="img-row">
+<img src="images/ricle/27.jpg" alt="Making custom candle scents" class="thumbnail"></figure>
 <h3>Make a custom candle @ The Candle Lab</h3>
 <p>Sniff dozens of scents from their candle wall and make your own combination to be poured in a new candle.</p>
 
 
 
-<figure>
-<img src="images/ricle/9.jpg" alt="4 lattes"></figure>
+<figure class="img-row">
+<img src="images/ricle/9.jpg" alt="4 lattes" class="thumbnail"></figure>
 <h3>Taste a latte flight @ Wholy Beans Coffee Co.</h3>
 <p>Grab a seat and a friend and enjoy a latte flights with unique, seasonal flavors.</p>
 
 
 
-<figure>
-<img src="images/ricle/18.jpg" alt="Rainforest in the greenhouse">
+<figure class="img-row">
+<img src="images/ricle/18.jpg" alt="Rainforest in the greenhouse" class="thumbnail">
 
 </figure>
 <h3>Enjoy nature inside @ Khron Conservatory</h3>
 <p>View real bonsai trees, a waterfall, and many beautiful plants inside Khron's greenhouses.</p>
 
-<figure>
-<img src="images/ricle/15.jpg" alt="Telescope and night sky">
+<figure class="img-row">
+<img src="images/ricle/15.jpg" alt="Telescope and night sky" class="thumbnail">
 
 </figure>
 <h3>Observe space @ Cincinnati Observatory</h3>
@@ -68,5 +70,14 @@
 <small> Olivia Humphrey's <br> Cincinnati Activity Guide 
 </small>
 </footer>
+<section id="lightbox" class="lightbox">
+
+  <div class="lightbox-content">
+
+    <button id="close-btn" class="close-btn">&times;</button>
+
+    <img id="lightbox-img" src="" alt="">
+  </div>
+</section>
 </div>
 </html>
